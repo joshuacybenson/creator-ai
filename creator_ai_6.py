@@ -298,4 +298,14 @@ with gr.Blocks(title='Creator AI 6.0') as app:
     export_btn.click(export_content, project_content, export_file)
     history_btn.click(get_history, current_user, history_table)
 
-app.launch(share=True, theme=gr.themes.Soft(primary_hue='purple', secondary_hue='violet'), css=CSS)
+
+app.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", "10000")),
+    share=False,
+    theme=gr.themes.Soft(
+        primary_hue="purple",
+        secondary_hue="violet"
+    ),
+    css=CSS
+)
