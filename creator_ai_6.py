@@ -302,10 +302,5 @@ with gr.Blocks(title='Creator AI 6.0') as app:
 app.launch(
     server_name="0.0.0.0",
     server_port=int(os.environ.get("PORT", "10000")),
-    share=False,
-    theme=gr.themes.Soft(
-        primary_hue="purple",
-        secondary_hue="violet"
-    ),
-    css=CSS
+    share=False
 )
